@@ -4,6 +4,13 @@
   "title": "Innerfetch",
   "description": "B2B company enrichment MCP: profiles, customers, vendors, competitors, people, and work emails.",
   "websiteUrl": "https://innerfetch.com",
+  "icons": [
+    {
+      "src": "https://innerfetch.com/metadata/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/innerfetch/innerfetch-mcp",
     "source": "github"

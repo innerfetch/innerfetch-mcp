@@ -1,3 +1,5 @@
+![Innerfetch API](https://innerfetch.com/og.jpg)
+
 # Innerfetch MCP Server
 
 Official remote Model Context Protocol (MCP) server configuration for **[Innerfetch](https://innerfetch.com)** — B2B data enrichment and company intelligence for AI agents and coding assistants.
